@@ -22,52 +22,55 @@ I specialize in full-stack development, microservices architecture, REST APIs, c
 - 🚀 Passionate about software architecture and emerging technologies.
 - 🌎 Open to international and remote opportunities.
 
+
+
 ---
+
 ## 🚀 Tech Stack
 
 ### 💻 Programming Languages
 
-![Java, TypeScript, JavaScript, Python](https://go-skill-icons.vercel.app/api/icons?i=java,typescript,javascript,python&theme=dark&titles=true)
+![Java · TypeScript · JavaScript · Python](assets/tech-stack/languages.png)
 
 ### ⚙️ Backend Development
 
-![Spring Boot, Spring Security, Node.js, NestJS, Maven](https://go-skill-icons.vercel.app/api/icons?i=spring,springsecurity,nodejs,nestjs,maven&theme=dark&titles=true)
+![Spring Boot · Spring Security · Node.js · NestJS · Maven](assets/tech-stack/backend.png)
 
 **Additional skills:** REST APIs · Microservices · JSF
 
 ### 🎨 Frontend Development
 
-![Angular, RxJS, HTML, CSS, Sass, Tailwind](https://go-skill-icons.vercel.app/api/icons?i=angular,reactivex,html,css,sass,tailwindcss,primeng,daisyui&theme=dark&titles=true&perline=8)
+![Angular · RxJS · HTML5 · CSS · Sass · Tailwind CSS · PrimeNG · DaisyUI](assets/tech-stack/frontend.png)
 
 **Additional skills:** Angular Material · Form.io · Responsive Design
 
 ### 🗄️ Databases & Data Analytics
 
-![MongoDB, SQL Server, MariaDB, PostgreSQL, MySQL, BigQuery](https://go-skill-icons.vercel.app/api/icons?i=mongodb,sqlserver,mariadb,postgresql,mysql,bigquery&theme=dark&titles=true)
+![MongoDB · SQL Server · MariaDB · PostgreSQL · MySQL · BigQuery](assets/tech-stack/databases.png)
 
 **Additional skills:** SQL · NoSQL · Aggregation Pipelines · Database Optimization
 
 ### ☁️ Cloud & DevOps
 
-![AWS, Google Cloud, Docker, Kubernetes, Firebase](https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,docker,kubernetes,firebase&theme=dark&titles=true)
+![AWS · Google Cloud · Docker · Kubernetes · Firebase](assets/tech-stack/cloud.png)
 
 **Additional skills:** AWS Cognito · CI/CD · GitLab CI/CD · Cloud Integration
 
 ### 🧪 Testing & Quality
 
-![JUnit, Jest, Karma](https://go-skill-icons.vercel.app/api/icons?i=junit,jest,karma&theme=dark&titles=true)
+![JUnit · Jest · Karma](assets/tech-stack/testing.png)
 
 **Additional skills:** Mockito · Jasmine · Unit Testing · Integration Testing · End-to-End Testing
 
 ### 🛠️ Development Tools
 
-![Git, GitHub, GitLab, Postman, VS Code, IntelliJ, Swagger, Eclipse](https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,postman,vscode,idea,swagger,eclipse&theme=dark&titles=true&perline=8)
+![Git · GitHub · GitLab · Postman · VS Code · IntelliJ IDEA · Swagger · Eclipse](assets/tech-stack/tools.png)
 
 **Additional skills:** OpenAPI · MongoDB Compass
 
 ### 🤖 AI-Assisted Development
 
-![Cursor, Antigravity, GitHub Copilot, ChatGPT](https://go-skill-icons.vercel.app/api/icons?i=cursor,antigravity,githubcopilot,chatgpt&theme=dark&titles=true)
+![Cursor · Antigravity · GitHub Copilot · ChatGPT](assets/tech-stack/ai.png)
 
 **Additional skills:** AI-assisted coding · AI Integration · Prompt Engineering
 
