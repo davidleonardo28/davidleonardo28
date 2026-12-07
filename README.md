@@ -27,12 +27,19 @@ I specialize in full-stack development, microservices architecture, REST APIs, c
 
 ## 🚀 Tech Stack
 
+
 ### 💻 Programming Languages
 
-| | | | |
-|:---:|:---:|:---:|:---:|
-| ![Java](https://skillicons.dev/icons?i=java) | ![TypeScript](https://skillicons.dev/icons?i=ts) | ![JavaScript](https://skillicons.dev/icons?i=js) | ![Python](https://skillicons.dev/icons?i=py) |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat) |
+<p>
+  <img src="https://skillicons.dev/icons?i=java,ts,js,py&theme=dark" alt="Programming Languages"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat"/>
+</p>
 
 ### ⚙️ Backend Development
 
