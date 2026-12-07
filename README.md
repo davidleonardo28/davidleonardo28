@@ -23,55 +23,56 @@ I specialize in full-stack development, microservices architecture, REST APIs, c
 - 🌎 Open to international and remote opportunities.
 
 ---
-
-
 ## 🚀 Tech Stack
 
 ### 💻 Programming Languages
 
-![Programming Languages](assets/tech-stack/languages.svg)
+![Java, TypeScript, JavaScript, Python](https://go-skill-icons.vercel.app/api/icons?i=java,typescript,javascript,python&theme=dark&titles=true)
 
 ### ⚙️ Backend Development
 
-![Backend Development](assets/tech-stack/backend.svg)
+![Spring Boot, Spring Security, Node.js, NestJS, Maven](https://go-skill-icons.vercel.app/api/icons?i=spring,springsecurity,nodejs,nestjs,maven&theme=dark&titles=true)
 
 **Additional skills:** REST APIs · Microservices · JSF
 
 ### 🎨 Frontend Development
 
-![Frontend Development](assets/tech-stack/frontend.svg)
+![Angular, RxJS, HTML, CSS, Sass, Tailwind](https://go-skill-icons.vercel.app/api/icons?i=angular,reactivex,html,css,sass,tailwindcss,primeng,daisyui&theme=dark&titles=true&perline=8)
 
 **Additional skills:** Angular Material · Form.io · Responsive Design
 
 ### 🗄️ Databases & Data Analytics
 
-![Databases](assets/tech-stack/databases.svg)
+![MongoDB, SQL Server, MariaDB, PostgreSQL, MySQL, BigQuery](https://go-skill-icons.vercel.app/api/icons?i=mongodb,sqlserver,mariadb,postgresql,mysql,bigquery&theme=dark&titles=true)
 
 **Additional skills:** SQL · NoSQL · Aggregation Pipelines · Database Optimization
 
 ### ☁️ Cloud & DevOps
 
-![Cloud & DevOps](assets/tech-stack/cloud.svg)
+![AWS, Google Cloud, Docker, Kubernetes, Firebase](https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,docker,kubernetes,firebase&theme=dark&titles=true)
 
 **Additional skills:** AWS Cognito · CI/CD · GitLab CI/CD · Cloud Integration
 
 ### 🧪 Testing & Quality
 
-![Testing](assets/tech-stack/testing.svg)
+![JUnit, Jest, Karma](https://go-skill-icons.vercel.app/api/icons?i=junit,jest,karma&theme=dark&titles=true)
 
-**Additional skills:** Unit Testing · Integration Testing · End-to-End Testing
+**Additional skills:** Mockito · Jasmine · Unit Testing · Integration Testing · End-to-End Testing
 
 ### 🛠️ Development Tools
 
-![Development Tools](assets/tech-stack/tools.svg)
+![Git, GitHub, GitLab, Postman, VS Code, IntelliJ, Swagger, Eclipse](https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,postman,vscode,idea,swagger,eclipse&theme=dark&titles=true&perline=8)
 
 **Additional skills:** OpenAPI · MongoDB Compass
 
 ### 🤖 AI-Assisted Development
 
-![AI Tools](assets/tech-stack/ai.svg)
+![Cursor, Antigravity, GitHub Copilot, ChatGPT](https://go-skill-icons.vercel.app/api/icons?i=cursor,antigravity,githubcopilot,chatgpt&theme=dark&titles=true)
 
-**Additional skills:** AI-assisted coding · AI integration · Prompt engineering
+**Additional skills:** AI-assisted coding · AI Integration · Prompt Engineering
+
+---
+
 
 ---
 
